@@ -1,0 +1,23 @@
+button {
+            background-color: green;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+
+         }
+        
+         #btn2 {
+            background-color: palevioletred;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+
+
+         }
+         .generalstyle {
+             background-color: indigo;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            
+         }

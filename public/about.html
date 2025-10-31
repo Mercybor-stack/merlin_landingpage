@@ -1,0 +1,130 @@
+<html>
+    <!-- the html elementscontains the head and body elementsas content -->
+
+<head>
+    <!-- head elements represents attribute/more information about metadata of the webpage -->
+     <!-- stylings,fonts ,:link to css pages for styling purposes -->
+      <!-- title of the window/active tab of the webPage -->
+
+    <title>Merlin class Homepage</title>
+    <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+    <!-- Latest compiled and minified CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Latest compiled JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- internal css -->
+     <style>
+        /* 1. make the container div become a grid container */
+
+         #grid-container {
+            display : grid;
+            grid-template-areas:
+            'n n n n'
+            's m m m'
+            'f f f f '
+    
+         }
+         #navbar {
+            background-color: red;
+            grid-area: n;
+            margin: 5px;
+         }
+         #sidemenu {
+            background-color: red;
+            grid-area: s;
+            margin: 5px;
+         }
+         #maincontent {
+            background-color: brown;
+            grid-area: m;
+            margin: 5px;
+         }
+         #footer{
+            background-color: chartreuse;
+            grid-area: f;
+            margin: 5px;
+         }
+            
+         #flex-container{
+            display:flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+
+
+
+            }
+            /* media queries */
+            @media screen and (max-width: 768px){
+                #grid-container{
+                    display: grid;
+                    grid-template-areas:
+                    'n n n n '
+                    's s s s '
+                    'm m m m '
+                    'f f f f '
+                    ;
+                }
+             
+         }
+     </style>
+     <link rel="stylesheet" href="../css/style.css" />
+
+</head>
+<body>
+    <div id="grid-container">
+        <div id="navbar">
+            <!-- A grey horizontal navbar that becomes vertical on small screens -->
+<nav class="navbar navbar-expand-sm bg-primary justify-content-center">
+
+  <div class="container-fluid">
+    <!-- Links -->
+    <ul class="navbar-nav">
+      <li class="nav-item">
+        <a class="nav-link" href="../index.html">Home</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">About us</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">Apply here</a>
+        <li class="nav-item">
+        <a class="nav-link" href="#">school outlook</a>
+      
+      </li>
+    </ul>
+  </div>
+
+</nav>
+Navbar</div>
+        <div id="sidemenu">
+            <div id="flex container">
+                <div>
+                    <p class="text-center">
+                        <a href="#">Grades</a>
+
+                    </p>
+                </div>
+                <div>
+                    <p class="text-center">
+                        <a href="#">Attendance</a>
+                    </p>
+                </div>
+                <div>
+                    <p class="text-center">
+                        <a href="#">meet recordings</a>
+                    </p>
+                </div>
+                <div>
+                    <p class="text-center">
+                        <a href="#">support</a>
+                    </p>
+                </div>
+            </div>
+           </div>
+        <div id="maincontent">main content</div>
+        <div id="footer">footer</div>
+    </div>
+
+</body>
+</html>
